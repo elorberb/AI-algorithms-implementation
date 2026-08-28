@@ -1,0 +1,4 @@
+{
+  "name": "AI Algorithms Implementation (Python)",
+  "install": "pip3 install --user -r requirements.txt"
+}
